@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../global.css">
+    <title>Paws & Claws</title>
+</head>
+<body>
+
+    <section class="header">
+        <header>
+            <img src="../images/Logo.png">
+        </header>
+
+        <nav>
+            <a href="../html-pages/index.html">Home</a>
+            <a href="../html-pages/about.html">About Us</a>
+            <a href="../html-pages/services.html">Services</a>
+            <a href="../html-pages/register.html">Register</a>
+            <a href="../html-pages/contact.html">Contact Us</a>
+            <a href="../html-pages/settings.html" class="active">Settings</a>
+            <a href="../html-pages/register.html"><button class="register-btn">Register Your Pet</button></a>
+        </nav>
+
+    </section>
+
+    <main class="settings-page">
+
+    <h1>Settings</h1>
+    <p class="settings-description">
+        Manage your veterinary practice and website preferences.
+    </p>
+
+    <section class="settings-card">
+
+        <div class="settings-header">
+            <h2>Manage Services</h2>
+            <button type="button" class="settings-button">
+                + Add Service
+            </button>
+        </div>
+
+        <p>Update the services available at your practice.</p>
+
+        <div class="service-row">
+            <h3>Vaccinations</h3>
+            <button type="button" class="edit-button">Edit</button>
+        </div>
+
+        <div class="service-row">
+            <h3>Health Checks</h3>
+            <button type="button" class="edit-button">Edit</button>
+        </div>
+
+        <div class="service-row">
+            <h3>Neutering</h3>
+            <button type="button" class="edit-button">Edit</button>
+        </div>
+
+        <div class="service-row">
+            <h3>Microchipping</h3>
+            <button type="button" class="edit-button">Edit</button>
+        </div>
+
+        <div class="service-row">
+            <h3>Dental Care</h3>
+            <button type="button" class="edit-button">Edit</button>
+        </div>
+
+        <div class="service-row">
+            <h3>Emergency Treatment</h3>
+            <button type="button" class="edit-button">Edit</button>
+        </div>
+
+    </section>
+
+    <section class="settings-card">
+
+        <h2>Opening Hours</h2>
+        <p>Manage the opening and closing times of your practice.</p>
+
+        <table class="hours-table">
+
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Opens</th>
+                    <th>Closes</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Monday - Friday</td>
+                    <td><input type="time" value="08:00" readonly></td>
+                    <td><input type="time" value="18:00" readonly></td>
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td><input type="time" value="09:00" readonly></td>
+                    <td><input type="time" value="13:00" readonly></td>
+                </tr>
+
+                <tr>
+                    <td>Sunday</td>
+                    <td colspan="2">Closed</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+        <button type="button" class="settings-button">
+            Save Opening Hours
+        </button>
+
+    </section>
+
+    <section class="settings-card">
+
+        <h2>Appearance</h2>
+        <p>Personalise the appearance of your website.</p>
+
+        <div class="theme-setting">
+
+            <div>
+                <h3>Dark Mode</h3>
+                <p>Switch between light and dark themes.</p>
+            </div>
+
+            <button type="button"
+                    class="theme-toggle"
+                    aria-label="Dark Mode"
+                    aria-pressed="false">
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+</body>
+</html>
